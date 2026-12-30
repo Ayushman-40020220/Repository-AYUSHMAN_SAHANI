@@ -14,7 +14,7 @@ export const PROFILE = {
   email: 'ayushmansahani639@gmail.com',
   githubUsername: 'Ayushman-40020220',
   githubUrl: 'https://github.com/Ayushman-40020220',
-  linkedinUrl: '', // Placeholder — add your LinkedIn URL here when ready
+  linkedinUrl: 'https://www.linkedin.com/in/ayushman-sahani-b4002736a',
   resumeUrl: '/Ayushman_Sahani_Resume.pdf',
   hero: {
     headlineTop: 'Engineering Ideas',

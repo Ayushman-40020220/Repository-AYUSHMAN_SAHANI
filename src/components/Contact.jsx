@@ -206,7 +206,7 @@ export default function Contact() {
                       LinkedIn
                     </p>
                     <p className="text-sm font-medium text-white group-hover:text-[#22D3EE] transition-colors truncate">
-                      Connect on LinkedIn
+                      linkedin.com/in/ayushman-sahani-b4002736a
                     </p>
                   </div>
                 </div>

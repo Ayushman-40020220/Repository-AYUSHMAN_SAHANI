@@ -81,7 +81,6 @@ npm run preview
 
 ## Personalization Checklist
 
-- **LinkedIn URL**: Open `src/data/portfolioData.js` and fill in `PROFILE.linkedinUrl`.
 - **Profile Photo**: Replace `src/assets/about-visual.jpg` with your portrait (or keep the abstract 3D prism artwork).
 - **Resume PDF**: Replace `public/Ayushman_Sahani_Resume.pdf` whenever you update your CV.
 - **Contact Form**: Create a free form on [Formspree](https://formspree.io) and set `VITE_FORMSPREE_ENDPOINT` in your `.env` and deployment environment variables.

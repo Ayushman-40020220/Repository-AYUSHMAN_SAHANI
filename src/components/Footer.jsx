@@ -1,5 +1,5 @@
 import { ArrowUp, Mail } from 'lucide-react';
-import { GithubIcon } from './BrandIcons';
+import { GithubIcon, LinkedinIcon } from './BrandIcons';
 import { NAV_LINKS, PROFILE } from '../data/portfolioData';
 
 export default function Footer() {
@@ -38,6 +38,17 @@ export default function Footer() {
             >
               <GithubIcon className="h-4 w-4" />
             </a>
+            {PROFILE.linkedinUrl && (
+              <a
+                href={PROFILE.linkedinUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn profile"
+                className="h-9 w-9 rounded-full border border-white/10 bg-[#101522] flex items-center justify-center text-slate-300 hover:border-[#22D3EE]/50 hover:text-white transition-colors"
+              >
+                <LinkedinIcon className="h-4 w-4" />
+              </a>
+            )}
             <a
               href={`mailto:${PROFILE.email}`}
               aria-label="Send email"
