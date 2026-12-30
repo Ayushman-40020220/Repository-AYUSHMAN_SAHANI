@@ -1,0 +1,123 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+7 0 obj
+<< /Length 8343 >>
+stream
+0.545 0.361 0.965 rg 0.0 786.0 612.0 6.0 re f
+0.220 0.741 0.973 rg 340.0 786.0 272.0 6.0 re f
+BT /F2 21.0 Tf 0.050 0.060 0.120 rg 44.0 748.0 Td (AYUSHMAN SAHANI) Tj ET
+BT /F1 9.8 Tf 0.280 0.310 0.400 rg 44.0 733.0 Td (Computer Science & Engineering Student  |  IIIT Bhubaneswar  |  Open to Internships) Tj ET
+BT /F1 8.5 Tf 0.300 0.340 0.450 rg 44.0 720.0 Td (Email: ayushmansahani639@gmail.com   |   GitHub: github.com/Ayushman-40020220   |   Bhubaneswar, India) Tj ET
+0.550 0.360 0.960 RG 0.90 w 44.0 709.0 m 568.0 709.0 l S
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 44.0 693.0 Td (SUMMARY) Tj ET
+0.780 0.800 0.880 RG 0.70 w 44.0 689.0 m 568.0 689.0 l S
+BT /F1 8.9 Tf 0.180 0.200 0.260 rg 44.0 676.0 Td (Computer Science and Engineering undergraduate at IIIT Bhubaneswar \(2023-2027\) focused on building) Tj ET
+BT /F1 8.9 Tf 0.180 0.200 0.260 rg 44.0 664.2 Td (practical full-stack web applications, AI/ML-powered systems, and scalable backend services.) Tj ET
+BT /F1 8.9 Tf 0.180 0.200 0.260 rg 44.0 652.4 Td (Interested in software engineering, data structures & algorithms, NLP, computer vision, and modern) Tj ET
+BT /F1 8.9 Tf 0.180 0.200 0.260 rg 44.0 640.6 Td (cloud-ready architectures.) Tj ET
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 44.0 618.8 Td (EDUCATION) Tj ET
+0.780 0.800 0.880 RG 0.70 w 44.0 614.8 m 568.0 614.8 l S
+BT /F2 10.0 Tf 0.070 0.090 0.150 rg 44.0 601.8 Td (International Institute of Information Technology, Bhubaneswar) Tj ET
+BT /F2 9.0 Tf 0.300 0.340 0.450 rg 485.0 601.8 Td (2023 - 2027) Tj ET
+BT /F1 9.0 Tf 0.220 0.250 0.330 rg 44.0 589.3 Td (Bachelor of Technology \(B.Tech\) in Computer Science and Engineering) Tj ET
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 44.0 567.3 Td (TECHNICAL SKILLS) Tj ET
+0.780 0.800 0.880 RG 0.70 w 44.0 563.3 m 568.0 563.3 l S
+BT /F2 8.9 Tf 0.100 0.120 0.190 rg 44.0 550.3 Td (Languages:) Tj ET
+BT /F1 8.9 Tf 0.200 0.230 0.300 rg 132.0 550.3 Td (C, C++, Java, Python, JavaScript, SQL) Tj ET
+BT /F2 8.9 Tf 0.100 0.120 0.190 rg 44.0 538.3 Td (Frontend:) Tj ET
+BT /F1 8.9 Tf 0.200 0.230 0.300 rg 132.0 538.3 Td (HTML5, CSS3, JavaScript, React) Tj ET
+BT /F2 8.9 Tf 0.100 0.120 0.190 rg 44.0 526.3 Td (Backend:) Tj ET
+BT /F1 8.9 Tf 0.200 0.230 0.300 rg 132.0 526.3 Td (Node.js, Express.js, FastAPI, REST APIs, Microservices) Tj ET
+BT /F2 8.9 Tf 0.100 0.120 0.190 rg 44.0 514.3 Td (Databases:) Tj ET
+BT /F1 8.9 Tf 0.200 0.230 0.300 rg 132.0 514.3 Td (MongoDB, PostgreSQL, Redis, Firebase) Tj ET
+BT /F2 8.9 Tf 0.100 0.120 0.190 rg 44.0 502.3 Td (AI / ML:) Tj ET
+BT /F1 8.9 Tf 0.200 0.230 0.300 rg 132.0 502.3 Td (OpenCV, YOLO, NLP, NLTK, LLM APIs, FAISS, Sentence Transformers) Tj ET
+BT /F2 8.9 Tf 0.100 0.120 0.190 rg 44.0 490.3 Td (Developer Tools:) Tj ET
+BT /F1 8.9 Tf 0.200 0.230 0.300 rg 132.0 490.3 Td (Git, GitHub, Docker, Postman, VS Code) Tj ET
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 44.0 468.3 Td (FEATURED PROJECTS) Tj ET
+0.780 0.800 0.880 RG 0.70 w 44.0 464.3 m 568.0 464.3 l S
+BT /F2 9.6 Tf 0.070 0.090 0.150 rg 44.0 451.3 Td (TicketIQ - AI-Powered Support Ticket Management System) Tj ET
+BT /F1 8.0 Tf 0.220 0.440 0.720 rg 394.0 451.3 Td (github: .../TicketIQ) Tj ET
+BT /F3 8.3 Tf 0.340 0.380 0.480 rg 44.0 440.1 Td (Stack: Node.js, Express, FastAPI, React, MongoDB, Redis, NLTK) Tj ET
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 48.0 428.6 Td (-) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 428.6 Td (Architected a multi-service support platform combining a Node.js/Express REST API gateway with) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 417.2 Td (a Python FastAPI AI microservice, MongoDB persistence, and Redis caching with TTL invalidation.) Tj ET
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 48.0 405.8 Td (-) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 405.8 Td (Implemented NLP pipeline featuring domain-tuned NER, NLTK VADER sentiment analysis, multi-class) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 394.4 Td (category classification, priority scoring, summarization, and step-by-step resolution) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 383.0 Td (generation with optional LLM integration.) Tj ET
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 48.0 371.6 Td (-) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 371.6 Td (Built JWT authentication and Role-Based Access Control \(Admin, Agent, User\) with internal agent) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 360.2 Td (notes, public replies, automated end-to-end tests, and a Postman collection.) Tj ET
+BT /F2 9.6 Tf 0.070 0.090 0.150 rg 44.0 344.8 Td (LearnScreen - AI-Assisted Early Screening & RAG Report System) Tj ET
+BT /F1 8.0 Tf 0.220 0.440 0.720 rg 394.0 344.8 Td (github: .../LEARNSCREEN) Tj ET
+BT /F3 8.3 Tf 0.340 0.380 0.480 rg 44.0 333.6 Td (Stack: Python, Streamlit, FAISS, Sentence Transformers, Groq) Tj ET
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 48.0 322.1 Td (-) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 322.1 Td (Developed a non-diagnostic screening demo for early ADHD and Dyslexia awareness indicators) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 310.7 Td (combining guided questionnaires for parents, teachers, or students with rule-based) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 299.3 Td (Low/Moderate/High scoring.) Tj ET
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 48.0 287.9 Td (-) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 287.9 Td (Integrated retrieval-augmented generation \(RAG\) using FAISS and Sentence Transformers over a) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 276.5 Td (curated knowledge base to generate grounded summary reports via Groq, with offline fallback) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 265.1 Td (support.) Tj ET
+BT /F2 9.6 Tf 0.070 0.090 0.150 rg 44.0 249.7 Td (Fill-It-Web - Smart Multi-Role Logistics Platform) Tj ET
+BT /F1 8.0 Tf 0.220 0.440 0.720 rg 394.0 249.7 Td (github: .../fill-it) Tj ET
+BT /F3 8.3 Tf 0.340 0.380 0.480 rg 44.0 238.5 Td (Stack: HTML5, CSS3, JavaScript, Firebase, Google Maps API) Tj ET
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 48.0 227.0 Td (-) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 227.0 Td (Built a responsive logistics web platform connecting customers and drivers with separate) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 215.6 Td (role-based dashboards, trip booking, real-time status tracking, trip history, and earnings) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 204.2 Td (overview.) Tj ET
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 48.0 192.8 Td (-) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 192.8 Td (Implemented Firebase Authentication \(email/password & Google Sign-In\), JWT-backed session) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 181.4 Td (handling, multi-language support across 10+ Indian languages, and Firebase Hosting deployment.) Tj ET
+BT /F2 9.6 Tf 0.070 0.090 0.150 rg 44.0 166.0 Td (AI Object Detection System) Tj ET
+BT /F1 8.0 Tf 0.220 0.440 0.720 rg 394.0 166.0 Td (github: .../OBJECT-DETECTION) Tj ET
+BT /F3 8.3 Tf 0.340 0.380 0.480 rg 44.0 154.8 Td (Stack: React, Material UI, FastAPI, Python, OpenCV, YOLO) Tj ET
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 48.0 143.3 Td (-) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 143.3 Td (Created a full-stack computer vision web app supporting live webcam streaming and uploaded) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 131.9 Td (video processing frame by frame using Ultralytics YOLO and OpenCV.) Tj ET
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 48.0 120.5 Td (-) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 120.5 Td (Connected a React and Material UI frontend to a FastAPI backend returning annotated frames and) Tj ET
+BT /F1 8.8 Tf 0.180 0.200 0.260 rg 58.0 109.1 Td (processed videos with labeled bounding boxes.) Tj ET
+BT /F2 9.0 Tf 0.360 0.220 0.780 rg 44.0 83.7 Td (EXPERIENCE & CERTIFICATIONS) Tj ET
+0.780 0.800 0.880 RG 0.70 w 44.0 79.7 m 568.0 79.7 l S
+BT /F2 9.6 Tf 0.070 0.090 0.150 rg 44.0 66.7 Td (Joint Director - Medical Department) Tj ET
+BT /F1 8.9 Tf 0.280 0.310 0.400 rg 44.0 54.9 Td (SAITED, SAI International School) Tj ET
+BT /F2 9.6 Tf 0.070 0.090 0.150 rg 44.0 39.4 Td (Deloitte Australia Technology Job Simulation) Tj ET
+BT /F1 8.9 Tf 0.280 0.310 0.400 rg 44.0 27.6 Td (Forage  |  Virtual Experience Program) Tj ET
+0.850 0.870 0.920 RG 0.60 w 44.0 38.0 m 568.0 38.0 l S
+BT /F1 7.4 Tf 0.480 0.510 0.580 rg 44.0 26.0 Td (Note: Generated from verified portfolio and GitHub repository details \(github.com/Ayushman-40020220\). Update with full CV as needed.) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000261 00000 n 
+0000000331 00000 n 
+0000000406 00000 n 
+0000000484 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+8879
+%%EOF
